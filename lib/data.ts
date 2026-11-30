@@ -117,7 +117,7 @@ export const SKILLS: { label: string; cls: "sa" | "em" | "am" | "ne"; hex: strin
 export const JOURNEY = [
   { hex: "#46C49B", when: "2024 — 2028", title: "B.Tech, Artificial Intelligence & Data Science", org: "Sri Krishna College of Engineering and Technology, Coimbatore", meta: "CGPA 8.16 / 10" },
   { hex: NEUTRAL, when: "2023 — 2024", title: "Higher Secondary (12th)", org: "SSVM Vidhan Matric HSS", meta: "91.67%" },
-  { hex: "#7BA4F4", when: "Oct — Nov 2026", title: "AI & Machine Learning Intern", org: "Airobosoft Products and Services LLP · built a face-recognition attendance system end to end (FastAPI + dlib, Node.js/MongoDB, React, Expo) and completed the Internsoft ML & AI course (60h)", meta: "Bangalore · Very Good" },
+  { hex: "#7BA4F4", when: "Oct — Nov 2026", title: "AI & Machine Learning Intern", org: "Airobosoft Products and Services LLP · built a face-recognition attendance system end to end (FastAPI + dlib, Node.js/MongoDB, React, Expo) and completed the Internsoft ML & AI course (60h)", meta: "Bangalore · On-site" },
   { hex: NEUTRAL, when: "May — Jun 2026", title: "Machine Learning virtual internship", org: "CodSoft · movie genre classification, credit card fraud detection, customer churn prediction", meta: "Virtual" },
 ];
 
