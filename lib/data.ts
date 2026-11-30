@@ -35,6 +35,12 @@ export interface Project {
 }
 
 export const PROJECTS: Record<string, Project> = {
+  attendance: { id: "attendance", tone: "em", cat: "AI · Full-stack", title: "Attendance Pro",
+    kind: "AI face-recognition attendance system · Internship project",
+    short: "End-to-end face-recognition attendance system with FastAPI + dlib, Express/MongoDB, React and Expo.",
+    d1: "Stateless FastAPI face service on dlib 128-d embeddings with image-quality gates and distance-plus-margin matching, wrapped by an Express/MongoDB backend, React admin dashboard and Expo mobile app.",
+    d2: "GPS geofencing, shift and late rules, leave management, Excel/PDF/CSV reports and device-key security; verified with 60+ automated tests and Docker Compose deployment.",
+    stack: ["Python", "FastAPI", "dlib", "Node.js", "MongoDB", "React", "React Native"], repo: null, demo: null },
   devpulse: { id: "devpulse", tone: "sa", cat: "Full-stack · Backend", title: "DevPulse",
     kind: "Developer productivity and repository management · Academic project",
     short: "Spring Boot and React platform with JWT auth, role-based access and pull request workflows.",
@@ -74,8 +80,8 @@ export const PROJECTS: Record<string, Project> = {
 };
 
 export const ORDER: Record<Role, string[]> = {
-  swe: ["devpulse", "codesync", "laws", "dispute", "attack", "medical"],
-  ds: ["dispute", "attack", "laws", "codesync", "devpulse", "medical"],
+  swe: ["attendance", "devpulse", "codesync", "laws", "dispute", "attack", "medical"],
+  ds: ["attendance", "dispute", "laws", "attack", "codesync", "devpulse", "medical"],
 };
 
 export const HERO: Record<Role, { tagline: string; chips: string[]; resumeLabel: string }> = {
@@ -94,23 +100,24 @@ export const HERO: Record<Role, { tagline: string; chips: string[]; resumeLabel:
 export const STATS = [
   { v: "195+", l: "LeetCode solved · 20 Hard" },
   { v: "8.16", l: "CGPA · B.Tech AI & DS" },
-  { v: "6", l: "Projects built" },
+  { v: "7", l: "Projects built" },
   { v: "2×", l: "NPTEL Elite" },
   { v: "2", l: "National hackathons" },
 ];
 
 export const SKILLS: { label: string; cls: "sa" | "em" | "am" | "ne"; hex: string; chips: string[] }[] = [
   { label: "Backend & web services", cls: "sa", hex: "#7BA4F4", chips: ["Spring Boot", "FastAPI", "REST APIs", "Node.js"] },
-  { label: "AI / ML", cls: "em", hex: "#46C49B", chips: ["Machine Learning", "NLP", "RAG", "LLMs", "Generative AI", "Explainable AI"] },
+  { label: "AI / ML", cls: "em", hex: "#46C49B", chips: ["Machine Learning", "NLP", "RAG", "LLMs", "Generative AI", "Computer Vision", "Explainable AI", "scikit-learn"] },
   { label: "Frontend & UI", cls: "am", hex: "#B39DF5", chips: ["React.js", "HTML5", "CSS3", "Three.js", "WebGL"] },
   { label: "Languages", cls: "ne", hex: NEUTRAL, chips: ["Java", "Python", "JavaScript", "TypeScript", "SQL", "C++"] },
   { label: "Databases", cls: "ne", hex: NEUTRAL, chips: ["MongoDB", "MySQL", "Supabase"] },
-  { label: "Foundations & tools", cls: "ne", hex: NEUTRAL, chips: ["DSA", "OOP", "OS", "System Design", "Git", "GitHub", "Postman", "Streamlit"] },
+  { label: "Foundations & tools", cls: "ne", hex: NEUTRAL, chips: ["DSA", "OOP", "OS", "System Design", "Git", "GitHub", "Docker", "Postman", "Streamlit"] },
 ];
 
 export const JOURNEY = [
   { hex: "#46C49B", when: "2024 — 2028", title: "B.Tech, Artificial Intelligence & Data Science", org: "Sri Krishna College of Engineering and Technology, Coimbatore", meta: "CGPA 8.16 / 10" },
   { hex: NEUTRAL, when: "2023 — 2024", title: "Higher Secondary (12th)", org: "SSVM Vidhan Matric HSS", meta: "91.67%" },
+  { hex: "#7BA4F4", when: "Oct — Nov 2026", title: "AI & Machine Learning Intern", org: "Airobosoft Products and Services LLP · built a face-recognition attendance system end to end (FastAPI + dlib, Node.js/MongoDB, React, Expo) and completed the Internsoft ML & AI course (60h)", meta: "Bangalore · Very Good" },
   { hex: NEUTRAL, when: "May — Jun 2026", title: "Machine Learning virtual internship", org: "CodSoft · movie genre classification, credit card fraud detection, customer churn prediction", meta: "Virtual" },
 ];
 
@@ -121,6 +128,7 @@ export const RECOGNITION = [
 ];
 
 export const CERTS = [
+  { name: "Internship — AI & ML", meta: "Airobosoft Products & Services · 2026" },
   { name: "NPTEL Elite — Applied AI", meta: "IIT Guwahati · 2026" },
   { name: "NPTEL Elite — Python", meta: "IIT Madras · 2025" },
   { name: "Introduction to Deep Learning", meta: "Infosys Springboard · 2026" },

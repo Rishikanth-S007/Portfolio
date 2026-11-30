@@ -28,7 +28,7 @@ export default function Projects() {
   return (
     <section id="projects" className="pt-36">
       <div className="mx-auto max-w-[1200px] px-8">
-        <SectionHead eyebrow="01 · Projects" title="Selected work" aside="Six projects across full-stack, machine learning and 3D. Ordered for the role selected above." />
+        <SectionHead eyebrow="01 · Projects" title="Selected work" aside="Seven projects across full-stack, machine learning and 3D. Ordered for the role selected above." />
       </div>
       <div
         ref={ref}
@@ -51,7 +51,7 @@ export default function Projects() {
                   <Dot color={t.hex} />
                   <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-[#888]">{p.cat}</span>
                 </div>
-                <span className="font-mono text-xs text-[#888]">0{i + 1} / 06</span>
+                <span className="font-mono text-xs text-[#888]">{String(i + 1).padStart(2, "0")} / {String(items.length).padStart(2, "0")}</span>
               </div>
               <div className="flex flex-col gap-1.5">
                 <h3 className="text-2xl font-semibold leading-[1.15] tracking-[-0.03em]">{p.title}</h3>
@@ -78,7 +78,7 @@ export default function Projects() {
       </div>
       <div className="mx-auto mt-5 max-w-[1200px] px-8" aria-hidden>
         <div className="h-px bg-white/[0.08]">
-          <div className="h-px bg-[#EDEDED] transition-[width] duration-100" style={{ width: `${Math.max(pct * 100, 100 / 6)}%` }} />
+          <div className="h-px bg-[#EDEDED] transition-[width] duration-100" style={{ width: `${Math.max(pct * 100, 100 / items.length)}%` }} />
         </div>
       </div>
     </section>
