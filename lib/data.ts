@@ -32,6 +32,8 @@ export interface Project {
   /** Set a real URL here to show the button; null hides it. */
   repo: string | null;
   demo: string | null;
+  /** Live preview shown on hover (see ProjectPreview). Omit for projects without a live site. */
+  preview?: { url: string; poster: string; caption: string };
 }
 
 export const PROJECTS: Record<string, Project> = {
@@ -53,12 +55,15 @@ export const PROJECTS: Record<string, Project> = {
     d1: "Live multi-user editing with Yjs, Monaco and WebSockets, plus authentication, a 16-problem bank and submission history.",
     d2: "Sandboxed code execution through Judge0 with a per-language test harness, verified through browser-based testing.",
     stack: ["React", "TypeScript", "Spring Boot", "Supabase", "Judge0"], repo: null, demo: null },
-  laws: { id: "laws", tone: "em", cat: "Machine learning · RAG", title: "Local Laws Teller",
-    kind: "AI legal assistant · Independent project",
-    short: "RAG assistant for Indian legal text on a FastAPI backend.",
-    d1: "Natural language queries over Indian legal text through a retrieval-augmented generation pipeline.",
-    d2: "ML inference, structured retrieval and vector search behind FastAPI REST APIs, designed for offline, low-resource devices.",
-    stack: ["React.js", "FastAPI", "RAG"], repo: null, demo: null },
+  laws: { id: "laws", tone: "em", cat: "Machine learning · RAG", title: "LegalGPT",
+    kind: "Indian law guide in English and Hindi · Independent project",
+    short: "Plain-language answers on Indian law from a reviewed knowledge base, with a validated LLM layer for Hindi.",
+    d1: "Describe a situation in English or Hindi and get the applicable BNS, BNSS or Labour Code sections, what to expect and what to do next, drawn from a reviewed knowledge base of 253 situations across 17 areas of law.",
+    d2: "FastAPI service with keyword routing and ONNX embeddings, plus a Gemini layer whose answers are checked against the source record before they are shown; 119 backend tests, deployed on Render and Vercel.",
+    stack: ["React", "FastAPI", "RAG", "Gemini", "pytest"],
+    repo: "https://github.com/Rishikanth-S007/LegalGPT",
+    demo: "https://legal-gpt-opal.vercel.app/local-law",
+    preview: { url: "https://legal-gpt-opal.vercel.app/local-law?preview=1", poster: "/previews/legalgpt.png", caption: "live · legal-gpt-opal.vercel.app" } },
   dispute: { id: "dispute", tone: "em", cat: "Machine learning · Data", title: "DisputeGuard AI",
     kind: "Merchant chargeback defence · Razorpay AI Buildathon",
     short: "Evidence extraction and risk scoring behind a financial safety gate.",
