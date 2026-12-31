@@ -55,6 +55,15 @@ export const PROJECTS: Record<string, Project> = {
     repo: "https://github.com/Rishikanth-S007/DevPulse",
     demo: "https://dev-pulse-ten-umber.vercel.app/",
     preview: { url: "https://dev-pulse-ten-umber.vercel.app/?preview=1", poster: "/previews/devpulse.png", caption: "live · dev-pulse-ten-umber.vercel.app" } },
+  shadow: { id: "shadow", tone: "am", cat: "AI · Developer tools", title: "Shadow Architect",
+    kind: "Pull request reviewer with team memory · Independent project",
+    short: "Warns on a pull request when it touches code that has broken before, citing the incident and the safer path.",
+    d1: "A GitHub webhook service that matches each pull request's diff against remembered incidents and standing rules, then posts one comment and shows each match beside the changed line.",
+    d2: "Hindsight memory and Groq summaries are optional and gated; merged reverts become candidates a person approves. 267 automated tests run against local fake servers.",
+    stack: ["Node.js", "Express", "GitHub API", "Hindsight", "Groq"],
+    repo: "https://github.com/Rishikanth-S007/Hindsight-Prj",
+    demo: "https://hindsight-prj.vercel.app/?preview=1",
+    preview: { url: "https://hindsight-prj.vercel.app/?preview=1", poster: "/previews/shadow-architect.png", caption: "sample data · hindsight-prj.vercel.app" } },
   codesync: { id: "codesync", tone: "sa", cat: "Full-stack · Real-time", title: "CodeSync",
     kind: "Real-time collaborative coding practice · Independent project",
     short: "Live multi-user editing with sandboxed code execution (Yjs, Monaco, WebSockets, Judge0).",
@@ -91,8 +100,8 @@ export const PROJECTS: Record<string, Project> = {
 };
 
 export const ORDER: Record<Role, string[]> = {
-  swe: ["attendance", "devpulse", "codesync", "laws", "dispute", "attack", "medical"],
-  ds: ["attendance", "dispute", "laws", "attack", "codesync", "devpulse", "medical"],
+  swe: ["attendance", "devpulse", "shadow", "codesync", "laws", "dispute", "attack", "medical"],
+  ds: ["attendance", "dispute", "laws", "shadow", "attack", "codesync", "devpulse", "medical"],
 };
 
 export const HERO: Record<Role, { tagline: string; chips: string[]; resumeLabel: string }> = {
@@ -111,7 +120,7 @@ export const HERO: Record<Role, { tagline: string; chips: string[]; resumeLabel:
 export const STATS = [
   { v: "195+", l: "LeetCode solved · 20 Hard" },
   { v: "8.16", l: "CGPA · B.Tech AI & DS" },
-  { v: "7", l: "Projects built" },
+  { v: "8", l: "Projects built" },
   { v: "2×", l: "NPTEL Elite" },
   { v: "2", l: "National hackathons" },
 ];
