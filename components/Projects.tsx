@@ -101,7 +101,7 @@ export default function Projects() {
   return (
     <section id="projects" className="pt-36">
       <div className="mx-auto max-w-[1200px] px-8">
-        <SectionHead eyebrow="01 · Projects" title="Selected work" aside="Seven projects across full-stack, machine learning and 3D. Ordered for the role selected above." />
+        <SectionHead eyebrow="01 · Projects" title="Selected work" aside={`${items.length} projects across full-stack, machine learning and 3D. Ordered for the role selected above.`} />
       </div>
       <div
         ref={ref}
